@@ -35,9 +35,15 @@
    * Explain why it's essential for new engineers (in your own words)
 
 **Answer:** 
-*TYPE_YOUR_ANSWER_HERE*
+*-ls
+  The ls command lists files and directories in the current folder.
+  It is essential for new engineers because they must always know where they are working and what files exist in a project.
+  
+  -cd
+  The cd command changes current directory.
+  It is important for new engineers because software projects usually contain many folders.*
 
 2. After one and a half years in the ISNE program, what advice would you give to prospective ISNE students? (Minimum 50 words)
 
 **Answer:** 
-*TYPE_YOUR_ANSWER_HERE*
+*My advice to propsective ISNE studnets is to practice consistently and not rely on lectures.Programmin and system skills improve through hands-on experience, not just theory.Try to build small projects,explore Linux commands, and experiment with Git on your own.Do not afarid od making mistakes because errors are part of the learning process.Also,manage your time well and start assignments early.The ISNE program can be chanllenging,butif you stay discipined and curious,you will gain strong technical skills and confidence.*
